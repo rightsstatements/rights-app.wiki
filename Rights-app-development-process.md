@@ -60,7 +60,7 @@ Adrian reviews the feature based on the provided instructions, and provides feed
 
 #### Final review by the International Rights Statements Working Group
 
-As soon as sufficient progress has been made so that review by the International Rights Statements Working Group makes sense, Felix does a pull request to merge the development branch into the master and assigns this pull request to [Mark](https://github.com/anarchivist). The same review process as above repeats with Mark and other members of the International Rights Statements Working Group as reviewers. As soon as the functionality works as desired, the development branch is merged into master.
+As soon as sufficient progress has been made so that review by the International Rights Statements Working Group makes sense, Felix does a pull request to merge the development branch into the master and assigns this pull request to [Mark](https://github.com/anarchivist). The same review process as above repeats with Mark and other members of the International Rights Statements Working Group as reviewers. As soon as the desired functionality is there, the development branch is merged into master.
 
 #### Travis CI
 
