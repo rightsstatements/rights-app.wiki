@@ -2,24 +2,18 @@ This document describes how the rights-app software is created. (It is based on 
 
 ## GitHub
 
-The software is developed on GitHub. Not just the results of the
-development process are published on GitHub, but instead the actual
-development (track issues, change code, discuss changes) happens here –
-open for anybody to follow.
+The software is developed on GitHub. Not just the results of the development process are published on GitHub, but instead the actual development (track issues, change code, discuss changes) happens here – open for anybody to follow.
 
 ### GitHub Flow
 
-A modified version of the GitHub workflow is used: the master branch is
-always in a deployable state. New features are developed in feature
-branches, which are merged into the development branch using pull
-requests. Then, the development branch is merged into the master branch.
-See details on [the GitHub
-flow](https://guides.github.com/introduction/flow/).
+A modified version of the GitHub workflow is used: the master branch is always in a deployable state. New features are developed in feature branches, which are merged into the development branch using pull
+requests with a first review within the development team. Then, the development branch is merged into the master branch using pull requests reviewed by the International Rights Statements Working Group.
+
+See details on [the GitHub flow](https://guides.github.com/introduction/flow/).
 
 ### GitHub Issues
 
-[GitHub issues](https://github.com/rightsstatements/rights-app/issues) are used to keep track
-of requirements and bugs.
+[GitHub issues](https://github.com/rightsstatements/rights-app/issues) are used to keep track of requirements, open questions and bugs.
 
 ## Waffle Board
 
