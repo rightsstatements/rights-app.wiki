@@ -30,7 +30,7 @@ Columns correspond to a specific label on GitHub issues, i.e. moving a card from
 
 ### Backlog
 
-The backlog contains all planned issues.
+The backlog contains all planned issues and open questions.
 
 ### Ready
 
@@ -42,13 +42,13 @@ An item is `ready` if it’s possible to start working on it, i.e. there are no 
 
 ### Review
 
-Felix pushed the commits corresponding to the issues he works on to a feature branch that is named after the features it adds, e.g. `dereference-vocab`. At some point, he deploys the changes from the feature branch to the staging system.
+Felix pushes the commits corresponding to the issues he works on to a feature branch that is named after the features it adds, e.g. `dereference-vocab`. He then deploys the changes from the feature branch to the staging system.
 
 #### Initial review by development team
 
-He then opens a pull request to merge the feature branch into the development branch with a summary of the
+Felix opens a pull request to merge the feature branch into the development branch with a summary of the
 changes, and associating the corresponding issues with keywords like "Fixes #123.", and instructions on how to
-test the behaviour on staging. The pull request and associated issues are automatically moved to the `review` colum. Felix assigns the pull request to [Adrian](https://github.com/acka47) who does the functional review.
+test the behaviour on staging. The pull request and associated issues are automatically moved to the `review` column. Felix assigns the pull request to [Adrian](https://github.com/acka47) who does the functional review.
 
 Adrian reviews the feature based on the provided instructions, and provides feedback on the functionality. If something has to be adjusted, Felix changes the code in additional commits, which he pushes to the feature branch. They are added to the existing pull request automatically. See [details on pull requests](https://help.github.com/articles/using-pull-requests/). At the end of the review, Adrian posts a `+1` comment and assigns it to Felix who merges the commits into the development branch. This process may be repeated several times before a pull request against the master is made.
 
