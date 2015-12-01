@@ -1,4 +1,4 @@
-This document describes how the rights-app software is created. (It is based on the [development process documentation text](https://hbz.github.io/#dev-process) by the lobid team. (Thanks to @fsteeg who wrote most of the lobid version.)) 
+This document describes how the rights-app software is created. It is based on the [development process documentation text](https://hbz.github.io/#dev-process) by the lobid team. (Thanks to @fsteeg who wrote most of the lobid version.)
 
 ## GitHub
 
@@ -6,8 +6,10 @@ The software is developed on GitHub. Not just the results of the development pro
 
 ### GitHub Flow
 
-A modified version of the GitHub workflow is used: the master branch is always in a deployable state. New features are developed in feature branches, which are merged into the development branch using pull
-requests with a first review within the development team. Then, the development branch is merged into the master branch using pull requests reviewed by the International Rights Statements Working Group.
+A modified version of the GitHub workflow is used: 
+* the master branch is always in a deployable state. 
+* New features are developed in feature branches, which are merged into the development branch using pull requests with a first review within the development team. 
+** The development branch is merged into the master branch using pull requests reviewed by the International Rights Statements Working Group.
 
 See details on [the GitHub flow](https://guides.github.com/introduction/flow/).
 
